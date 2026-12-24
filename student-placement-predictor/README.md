@@ -34,3 +34,5 @@ student-placement-predictor/
    ```bash
    python -m pytest
    ```
+4 run 
+python -m streamlit run app.py
