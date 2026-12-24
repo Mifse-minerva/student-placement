@@ -1,0 +1,351 @@
+student_id,department,cgpa,internships,projects,certifications,coding_score,communication_score,backlogs,placed,package_lpa
+STU1001,Electronics,7.93,0,3,1,70.7,65.1,0,1,8.54
+STU1002,Information Tech,8.81,2,4,1,72.4,73.0,0,1,13.8
+STU1003,Mechanical,8.24,3,3,1,90.1,72.5,0,1,16.39
+STU1004,Electronics,5.19,1,1,0,86.4,70.8,0,1,8.63
+STU1005,Computer Science,7.92,1,3,2,25.0,71.6,0,1,7.59
+STU1006,Civil,7.68,0,3,1,63.2,69.2,0,1,8.36
+STU1007,Electronics,8.03,3,4,1,65.5,53.3,1,1,11.09
+STU1008,Electronics,9.3,0,5,1,41.7,65.3,3,0,0.0
+STU1009,Computer Science,5.43,0,5,4,69.4,83.9,2,0,0.0
+STU1010,Information Tech,6.98,1,4,3,86.7,54.2,0,1,11.93
+STU1011,Information Tech,8.22,0,2,2,51.7,69.5,0,1,9.56
+STU1012,Civil,5.94,1,3,1,73.0,61.3,0,0,0.0
+STU1013,Electronics,9.15,1,1,4,54.3,73.4,1,1,9.37
+STU1014,Mechanical,7.99,1,5,4,57.9,66.9,1,1,9.9
+STU1015,Information Tech,8.49,0,5,0,90.2,91.2,1,1,13.79
+STU1016,Computer Science,7.0,0,5,4,59.9,78.6,2,1,9.06
+STU1017,Information Tech,8.45,1,2,3,74.9,54.9,0,1,10.98
+STU1018,Computer Science,8.72,0,2,0,39.9,80.7,1,1,9.91
+STU1019,Mechanical,7.84,2,5,3,95.9,61.9,1,1,13.48
+STU1020,Electronics,7.85,0,3,0,77.0,64.5,0,1,8.38
+STU1021,Electronics,7.88,1,4,0,65.3,76.1,2,1,9.71
+STU1022,Information Tech,6.69,1,3,0,76.6,65.6,0,1,11.26
+STU1023,Civil,7.45,1,3,2,46.9,83.6,3,0,0.0
+STU1024,Mechanical,7.44,0,4,3,85.7,61.9,1,1,10.09
+STU1025,Electronics,8.0,0,5,2,63.1,64.0,0,1,8.83
+STU1026,Computer Science,8.65,2,2,0,64.9,63.5,0,1,12.72
+STU1027,Information Tech,6.49,0,5,0,60.6,64.6,0,1,8.07
+STU1028,Computer Science,7.47,1,2,4,59.3,86.3,1,1,9.83
+STU1029,Computer Science,9.16,1,3,4,78.4,80.2,1,1,14.44
+STU1030,Electronics,6.82,1,5,3,71.8,94.2,0,1,11.21
+STU1031,Electronics,6.74,1,5,0,77.8,100.0,1,1,10.16
+STU1032,Civil,7.81,2,5,4,67.9,58.6,0,1,10.61
+STU1033,Computer Science,8.49,2,2,3,75.7,72.9,0,1,13.25
+STU1034,Information Tech,7.61,1,5,2,61.7,56.7,0,1,12.32
+STU1035,Information Tech,9.0,1,5,0,100.0,61.9,0,1,13.78
+STU1036,Computer Science,8.5,1,5,4,44.5,63.8,0,1,10.99
+STU1037,Computer Science,8.48,1,1,2,86.9,58.3,0,1,10.77
+STU1038,Information Tech,8.18,2,4,0,88.5,58.3,0,1,13.7
+STU1039,Computer Science,9.9,1,5,1,55.2,70.1,0,1,12.97
+STU1040,Electronics,7.38,1,4,2,100.0,56.2,2,1,11.25
+STU1041,Information Tech,5.5,3,2,0,82.9,82.9,0,1,11.95
+STU1042,Mechanical,9.28,0,4,1,82.6,60.1,2,1,11.36
+STU1043,Electronics,7.12,1,1,2,68.4,100.0,0,1,8.46
+STU1044,Computer Science,7.71,2,3,4,64.7,66.1,0,1,10.47
+STU1045,Mechanical,8.98,0,4,0,64.9,72.9,0,1,10.75
+STU1046,Mechanical,5.92,0,3,2,73.9,55.2,0,0,0.0
+STU1047,Information Tech,6.29,0,4,4,89.0,94.2,0,1,11.69
+STU1048,Computer Science,5.92,3,2,4,70.7,86.6,0,1,10.29
+STU1049,Electronics,6.77,0,4,4,54.3,75.9,0,1,7.2
+STU1050,Computer Science,8.06,0,4,0,80.4,54.5,0,1,11.66
+STU1051,Computer Science,8.15,0,4,4,81.8,74.7,0,1,11.01
+STU1052,Computer Science,7.89,0,2,4,77.8,57.4,0,1,9.89
+STU1053,Electronics,6.12,1,2,1,79.2,91.0,1,0,0.0
+STU1054,Electronics,5.17,1,2,2,63.9,82.5,0,0,0.0
+STU1055,Electronics,7.66,1,3,2,54.1,73.2,3,0,0.0
+STU1056,Electronics,7.1,1,3,2,55.0,40.3,1,0,0.0
+STU1057,Information Tech,8.08,2,2,1,43.5,59.2,3,0,0.0
+STU1058,Information Tech,8.34,0,3,4,71.6,80.9,1,1,10.29
+STU1059,Computer Science,7.75,2,2,4,66.7,87.8,0,1,12.95
+STU1060,Computer Science,8.4,1,2,1,61.4,86.4,0,1,12.06
+STU1061,Electronics,7.84,0,4,4,25.0,51.3,0,0,0.0
+STU1062,Information Tech,8.16,2,5,1,49.3,75.9,1,1,12.67
+STU1063,Information Tech,6.86,2,2,3,84.8,85.2,0,1,12.32
+STU1064,Electronics,7.41,1,5,2,58.0,50.4,0,1,9.23
+STU1065,Electronics,7.81,3,3,2,73.4,71.9,2,1,12.6
+STU1066,Information Tech,8.46,1,1,0,47.1,75.6,0,1,10.47
+STU1067,Information Tech,7.19,1,2,3,89.6,68.1,0,1,11.54
+STU1068,Computer Science,8.15,3,1,1,65.8,47.9,1,1,11.84
+STU1069,Computer Science,7.32,1,1,1,72.4,67.8,0,1,10.8
+STU1070,Information Tech,7.48,2,2,0,100.0,67.7,0,1,14.2
+STU1071,Computer Science,8.47,1,3,4,90.7,70.1,1,1,14.09
+STU1072,Information Tech,5.51,2,4,0,63.4,64.7,0,1,9.58
+STU1073,Mechanical,6.24,1,1,3,59.1,66.2,0,1,5.34
+STU1074,Computer Science,6.04,0,5,4,63.1,71.5,0,1,8.04
+STU1075,Computer Science,5.15,1,2,0,75.6,77.8,0,0,0.0
+STU1076,Computer Science,6.89,1,1,2,66.4,68.0,0,1,9.62
+STU1077,Computer Science,8.39,0,4,2,62.1,66.7,2,1,11.27
+STU1078,Electronics,7.3,0,4,1,90.0,73.2,2,1,9.99
+STU1079,Information Tech,7.81,1,4,3,66.3,47.0,0,1,11.89
+STU1080,Electronics,8.74,0,1,2,100.0,78.2,0,1,12.42
+STU1081,Electronics,8.99,0,1,2,69.4,72.0,0,1,9.26
+STU1082,Information Tech,7.53,2,2,2,94.8,72.5,1,1,12.82
+STU1083,Mechanical,9.02,2,3,4,73.4,84.5,0,1,14.3
+STU1084,Computer Science,7.7,2,5,3,82.4,46.6,0,1,13.3
+STU1085,Computer Science,6.72,1,2,1,57.1,46.3,0,0,0.0
+STU1086,Computer Science,6.98,2,1,4,55.2,75.6,3,0,0.0
+STU1087,Electronics,6.05,1,5,4,74.9,71.9,0,1,8.42
+STU1088,Information Tech,6.67,0,1,4,82.8,74.2,2,0,0.0
+STU1089,Computer Science,7.22,0,1,3,68.6,66.0,0,1,8.8
+STU1090,Information Tech,8.44,2,3,1,48.7,80.6,2,1,11.09
+STU1091,Computer Science,9.41,0,3,3,47.6,84.1,0,1,13.14
+STU1092,Electronics,6.15,1,4,1,46.6,78.3,0,0,0.0
+STU1093,Information Tech,8.01,3,5,1,41.5,68.6,2,1,11.36
+STU1094,Information Tech,6.51,0,5,2,69.6,44.6,2,0,0.0
+STU1095,Computer Science,8.1,0,2,4,84.9,82.0,0,1,12.69
+STU1096,Electronics,7.46,3,5,2,67.8,87.9,0,1,13.03
+STU1097,Information Tech,5.68,1,4,1,34.1,80.4,0,0,0.0
+STU1098,Computer Science,8.57,0,1,2,65.1,60.6,0,1,7.76
+STU1099,Computer Science,6.96,2,5,1,65.6,80.8,0,1,11.72
+STU1100,Civil,7.04,2,1,3,99.4,83.2,2,1,10.88
+STU1101,Mechanical,6.48,1,3,1,46.1,92.3,0,0,0.0
+STU1102,Electronics,6.91,1,4,2,62.1,60.6,1,1,8.48
+STU1103,Computer Science,8.05,1,2,1,93.6,69.1,0,1,10.84
+STU1104,Civil,7.4,0,2,1,74.7,81.7,0,1,7.32
+STU1105,Electronics,7.95,1,3,4,76.4,72.7,0,1,10.05
+STU1106,Electronics,7.98,1,5,1,69.7,57.5,0,1,9.77
+STU1107,Information Tech,8.99,2,2,0,72.9,77.4,0,1,13.97
+STU1108,Computer Science,7.24,2,4,1,79.7,79.5,0,1,13.44
+STU1109,Computer Science,6.05,0,3,2,55.9,73.1,2,0,0.0
+STU1110,Mechanical,8.72,1,1,0,81.2,74.9,1,1,11.52
+STU1111,Information Tech,7.25,1,4,1,47.4,68.6,2,0,0.0
+STU1112,Computer Science,8.77,2,5,0,72.9,91.2,0,1,15.15
+STU1113,Computer Science,8.0,1,3,2,70.7,60.3,0,1,11.42
+STU1114,Information Tech,7.46,1,1,3,58.8,64.4,0,1,9.33
+STU1115,Computer Science,7.97,1,1,4,67.7,72.1,0,1,10.48
+STU1116,Mechanical,9.65,1,3,1,58.7,83.4,0,1,11.03
+STU1117,Electronics,9.78,2,3,4,51.9,52.5,0,1,10.94
+STU1118,Electronics,7.67,2,3,1,62.7,55.0,0,1,9.09
+STU1119,Information Tech,7.77,1,2,3,51.4,45.5,0,1,8.93
+STU1120,Electronics,8.73,2,3,2,72.8,72.4,0,1,12.16
+STU1121,Information Tech,6.71,3,2,3,50.7,57.5,0,1,9.44
+STU1122,Electronics,7.95,1,4,3,78.7,67.0,0,1,10.39
+STU1123,Computer Science,7.57,1,4,2,50.3,80.6,0,1,9.19
+STU1124,Information Tech,7.93,0,4,1,59.5,63.7,0,1,10.48
+STU1125,Computer Science,6.72,2,1,2,58.6,75.0,0,1,9.6
+STU1126,Information Tech,5.93,1,5,4,87.9,68.1,0,1,10.65
+STU1127,Computer Science,5.42,1,1,4,73.0,80.7,1,0,0.0
+STU1128,Computer Science,6.43,0,5,4,64.8,78.2,0,1,8.8
+STU1129,Computer Science,7.12,2,1,0,75.5,63.0,0,1,9.69
+STU1130,Information Tech,7.29,1,3,2,36.4,69.8,3,0,0.0
+STU1131,Computer Science,9.63,2,1,0,67.4,85.6,0,1,13.26
+STU1132,Civil,8.76,0,1,3,98.0,77.1,2,1,10.75
+STU1133,Information Tech,6.59,3,4,4,70.0,53.8,1,1,12.15
+STU1134,Computer Science,7.97,0,4,0,69.0,80.5,0,1,11.88
+STU1135,Information Tech,7.17,0,1,3,76.2,57.9,0,1,8.56
+STU1136,Computer Science,7.3,2,5,4,81.4,90.4,1,1,13.13
+STU1137,Civil,7.79,3,2,4,38.0,85.3,3,1,10.14
+STU1138,Information Tech,8.25,0,2,1,42.8,75.8,0,1,7.8
+STU1139,Electronics,7.24,1,2,0,71.2,74.0,0,1,10.53
+STU1140,Computer Science,8.72,2,3,4,57.3,69.3,0,1,12.37
+STU1141,Information Tech,6.4,2,1,4,87.7,80.8,0,1,9.64
+STU1142,Information Tech,7.61,1,3,2,63.3,67.2,1,1,10.69
+STU1143,Civil,9.9,1,2,4,39.0,75.1,0,1,11.12
+STU1144,Information Tech,7.83,2,1,0,49.0,83.3,1,1,11.63
+STU1145,Information Tech,9.1,2,2,3,26.8,64.7,2,1,11.47
+STU1146,Computer Science,7.7,2,4,0,64.5,64.0,0,1,11.21
+STU1147,Computer Science,8.21,1,4,4,65.2,56.5,0,1,12.09
+STU1148,Information Tech,7.54,0,2,3,61.6,58.2,1,1,7.7
+STU1149,Information Tech,7.42,3,2,4,84.2,48.2,1,1,13.21
+STU1150,Computer Science,6.78,2,4,2,86.0,81.5,2,1,12.12
+STU1151,Mechanical,8.05,2,4,0,65.4,95.5,0,1,11.53
+STU1152,Mechanical,6.71,0,5,0,36.0,90.5,0,0,0.0
+STU1153,Computer Science,8.3,0,5,1,77.3,50.9,0,1,12.22
+STU1154,Information Tech,8.74,2,5,3,76.3,81.4,2,1,15.76
+STU1155,Computer Science,7.98,0,5,0,72.6,90.5,0,1,12.17
+STU1156,Electronics,7.3,3,3,4,82.7,66.1,0,1,11.22
+STU1157,Computer Science,8.08,1,2,1,50.5,73.3,0,1,9.41
+STU1158,Electronics,7.28,2,2,2,98.1,45.9,0,1,10.66
+STU1159,Electronics,8.58,2,2,1,53.6,75.5,1,1,11.01
+STU1160,Electronics,5.68,1,4,2,79.2,58.2,0,1,9.59
+STU1161,Computer Science,7.25,1,4,2,42.7,74.6,0,1,10.01
+STU1162,Mechanical,5.51,1,5,0,54.0,51.7,2,0,0.0
+STU1163,Computer Science,6.03,1,1,2,90.7,79.1,1,1,7.83
+STU1164,Computer Science,9.03,1,3,3,64.1,85.3,0,1,11.05
+STU1165,Information Tech,8.54,1,2,4,80.6,61.8,0,1,13.3
+STU1166,Information Tech,6.84,3,5,1,71.6,57.2,3,1,12.72
+STU1167,Mechanical,6.02,1,2,4,66.4,44.0,1,0,0.0
+STU1168,Mechanical,5.0,0,1,4,88.5,68.5,0,0,0.0
+STU1169,Computer Science,7.03,1,3,4,64.5,64.4,0,1,10.83
+STU1170,Civil,9.9,1,5,1,41.3,51.8,0,1,10.31
+STU1171,Computer Science,8.06,0,5,4,56.0,77.9,0,1,10.15
+STU1172,Information Tech,7.01,0,1,2,76.3,66.2,1,0,0.0
+STU1173,Computer Science,8.09,2,2,0,73.9,58.0,0,1,12.32
+STU1174,Civil,5.96,1,1,1,44.5,64.8,0,0,0.0
+STU1175,Computer Science,7.29,3,2,3,57.1,85.9,1,1,12.34
+STU1176,Computer Science,7.7,1,3,0,59.3,79.8,2,0,0.0
+STU1177,Information Tech,7.51,0,2,2,62.5,70.3,1,1,9.7
+STU1178,Civil,8.43,2,1,3,47.4,80.0,0,1,8.33
+STU1179,Mechanical,7.96,2,3,0,58.6,56.9,0,1,10.5
+STU1180,Electronics,8.3,1,1,2,57.1,72.4,0,1,8.28
+STU1181,Mechanical,6.88,0,2,1,79.6,73.9,0,1,5.87
+STU1182,Mechanical,8.54,0,1,2,80.1,65.9,0,1,7.37
+STU1183,Information Tech,9.31,1,1,1,65.8,77.7,0,1,10.99
+STU1184,Computer Science,6.58,1,3,4,62.1,61.9,0,1,9.45
+STU1185,Electronics,6.67,1,5,0,70.1,78.6,2,0,0.0
+STU1186,Electronics,9.0,0,4,4,55.8,79.2,3,1,9.77
+STU1187,Information Tech,7.4,1,1,3,50.8,34.1,0,0,0.0
+STU1188,Computer Science,9.07,3,1,4,53.9,87.5,0,1,12.22
+STU1189,Electronics,7.14,2,2,4,58.5,32.4,0,1,7.74
+STU1190,Computer Science,9.13,1,4,0,50.5,64.0,0,1,11.71
+STU1191,Civil,7.74,0,4,4,70.4,85.3,0,1,8.88
+STU1192,Computer Science,7.87,1,5,2,78.9,67.9,0,1,12.79
+STU1193,Computer Science,9.24,1,2,4,44.2,52.9,1,1,8.51
+STU1194,Mechanical,7.22,2,1,4,68.4,57.8,0,1,10.1
+STU1195,Computer Science,6.61,2,1,2,64.7,85.3,2,0,0.0
+STU1196,Computer Science,7.13,3,1,1,73.1,47.0,0,1,13.11
+STU1197,Information Tech,8.07,3,1,0,67.8,86.7,0,1,13.19
+STU1198,Mechanical,5.96,3,5,0,46.2,71.3,0,1,10.13
+STU1199,Computer Science,8.27,3,2,1,49.1,56.5,0,1,11.53
+STU1200,Computer Science,7.03,0,5,4,68.4,64.4,0,1,9.77
+STU1201,Electronics,8.81,0,3,2,83.4,58.8,3,0,0.0
+STU1202,Civil,5.09,1,3,2,34.8,83.3,0,0,0.0
+STU1203,Information Tech,6.77,1,3,1,73.2,81.5,0,1,10.9
+STU1204,Computer Science,5.83,0,5,2,85.8,49.7,0,1,8.86
+STU1205,Computer Science,6.73,2,1,3,65.7,66.8,0,1,9.73
+STU1206,Computer Science,7.86,1,1,4,76.3,60.8,0,1,10.02
+STU1207,Computer Science,7.41,1,3,3,57.5,88.8,0,1,12.33
+STU1208,Electronics,7.33,0,2,3,66.2,54.4,1,0,0.0
+STU1209,Computer Science,7.43,1,3,4,43.7,92.9,0,1,10.8
+STU1210,Information Tech,7.81,0,4,2,32.8,71.6,0,1,7.58
+STU1211,Electronics,6.54,2,3,4,82.1,56.9,1,1,10.28
+STU1212,Information Tech,8.34,1,2,1,53.2,63.2,2,1,8.74
+STU1213,Computer Science,8.3,2,2,0,61.2,61.6,0,1,11.14
+STU1214,Mechanical,8.0,1,4,2,47.2,55.4,0,1,8.48
+STU1215,Electronics,8.18,1,2,0,46.9,73.2,0,1,9.46
+STU1216,Electronics,7.91,1,3,0,65.4,56.0,0,1,9.32
+STU1217,Computer Science,9.74,2,3,4,57.1,43.7,0,1,13.88
+STU1218,Computer Science,7.51,2,4,3,73.7,67.1,1,1,13.2
+STU1219,Civil,7.28,0,4,1,74.8,48.6,0,1,9.61
+STU1220,Information Tech,6.81,3,3,4,72.8,62.2,1,1,12.32
+STU1221,Computer Science,6.52,0,2,0,71.6,60.2,0,0,0.0
+STU1222,Information Tech,6.29,2,2,1,91.7,60.7,2,1,11.15
+STU1223,Electronics,6.67,0,3,3,52.0,98.0,1,0,0.0
+STU1224,Civil,7.53,1,2,1,67.2,72.7,0,1,7.88
+STU1225,Computer Science,7.95,2,4,3,85.0,75.2,0,1,16.21
+STU1226,Civil,7.65,0,2,4,87.0,48.9,0,1,9.35
+STU1227,Computer Science,6.8,1,4,0,46.7,63.5,1,1,8.3
+STU1228,Information Tech,8.55,1,4,0,63.3,74.8,0,1,13.16
+STU1229,Electronics,8.38,1,5,4,88.4,58.7,0,1,12.94
+STU1230,Computer Science,7.43,2,1,2,75.6,83.8,0,1,13.53
+STU1231,Computer Science,6.91,2,4,2,70.9,56.4,1,1,10.14
+STU1232,Information Tech,8.18,2,1,2,64.7,68.3,0,1,11.17
+STU1233,Civil,7.8,1,2,2,62.2,64.4,0,1,8.18
+STU1234,Information Tech,6.08,1,1,3,72.3,74.1,3,0,0.0
+STU1235,Civil,7.53,1,1,2,64.2,63.7,0,0,0.0
+STU1236,Mechanical,7.88,1,1,0,67.4,68.5,1,0,0.0
+STU1237,Information Tech,6.66,0,1,3,69.2,68.9,0,1,8.41
+STU1238,Electronics,7.8,3,5,3,57.8,62.5,0,1,13.85
+STU1239,Computer Science,6.07,2,1,0,76.0,78.3,2,0,0.0
+STU1240,Computer Science,9.0,2,2,1,100.0,75.1,0,1,15.25
+STU1241,Mechanical,8.91,1,4,3,41.3,70.8,1,1,9.42
+STU1242,Electronics,7.33,1,5,3,72.9,66.4,0,1,11.11
+STU1243,Computer Science,7.98,1,5,0,56.6,82.4,0,1,11.16
+STU1244,Information Tech,5.07,1,1,0,76.7,68.9,0,0,0.0
+STU1245,Electronics,6.39,1,5,2,68.7,68.0,0,1,9.87
+STU1246,Mechanical,7.29,0,4,2,79.4,73.4,0,1,9.65
+STU1247,Electronics,6.47,0,1,4,85.6,94.1,0,1,6.42
+STU1248,Information Tech,8.35,3,3,2,70.9,54.6,0,1,12.65
+STU1249,Information Tech,9.7,1,5,4,85.0,82.0,0,1,16.93
+STU1250,Information Tech,6.36,3,2,1,32.8,47.4,0,0,0.0
+STU1251,Electronics,6.72,0,1,2,91.9,74.8,0,1,7.68
+STU1252,Mechanical,7.85,1,5,0,73.6,92.5,2,1,11.54
+STU1253,Information Tech,9.29,0,5,2,84.2,78.4,0,1,13.9
+STU1254,Computer Science,6.32,1,5,0,49.7,74.2,0,1,9.68
+STU1255,Computer Science,7.86,0,5,2,55.5,64.7,1,1,8.59
+STU1256,Electronics,9.51,0,5,1,70.2,72.4,1,1,10.78
+STU1257,Mechanical,5.87,3,3,0,67.7,68.7,0,1,10.12
+STU1258,Computer Science,6.25,1,1,0,72.2,61.8,0,1,8.41
+STU1259,Computer Science,7.16,1,4,2,84.3,68.2,0,1,12.43
+STU1260,Information Tech,7.05,1,2,4,41.5,74.6,0,1,6.86
+STU1261,Computer Science,8.45,1,3,0,82.6,62.0,1,1,12.9
+STU1262,Mechanical,7.85,1,4,2,68.1,61.5,3,0,0.0
+STU1263,Computer Science,5.74,0,5,1,64.9,54.3,0,0,0.0
+STU1264,Computer Science,8.14,3,2,4,45.9,77.1,1,1,11.93
+STU1265,Civil,6.99,2,2,2,75.5,79.1,0,1,10.19
+STU1266,Computer Science,8.94,2,4,4,31.8,75.0,0,1,10.61
+STU1267,Computer Science,6.94,1,1,1,77.7,84.5,1,0,0.0
+STU1268,Computer Science,6.93,0,3,0,45.6,73.1,0,0,0.0
+STU1269,Computer Science,8.17,3,4,2,68.8,77.1,0,1,14.36
+STU1270,Computer Science,8.4,1,3,3,66.2,75.9,0,1,10.98
+STU1271,Computer Science,8.07,0,2,4,85.5,70.8,3,0,0.0
+STU1272,Computer Science,5.83,1,5,4,65.3,65.1,0,1,9.77
+STU1273,Computer Science,8.16,2,2,4,57.6,100.0,0,1,11.93
+STU1274,Information Tech,6.51,1,4,3,60.4,66.1,0,1,9.79
+STU1275,Electronics,7.85,2,3,1,87.1,63.3,0,1,12.51
+STU1276,Information Tech,6.11,2,1,2,76.0,77.6,0,1,11.0
+STU1277,Computer Science,8.07,0,3,0,62.2,75.3,1,0,0.0
+STU1278,Information Tech,6.75,3,1,2,64.5,53.7,1,1,11.37
+STU1279,Mechanical,6.25,1,5,1,44.5,86.6,2,0,0.0
+STU1280,Mechanical,8.35,1,4,0,73.8,70.8,1,1,10.38
+STU1281,Computer Science,7.85,0,2,1,41.6,57.6,0,1,7.07
+STU1282,Computer Science,6.96,3,3,2,79.3,87.5,0,1,13.4
+STU1283,Computer Science,9.12,1,4,1,69.9,80.1,0,1,12.41
+STU1284,Computer Science,7.14,0,2,4,100.0,55.6,0,1,10.3
+STU1285,Information Tech,7.63,1,2,2,51.5,95.1,2,0,0.0
+STU1286,Information Tech,7.88,0,3,4,66.5,80.6,1,1,9.6
+STU1287,Computer Science,6.95,0,2,3,95.0,71.9,3,0,0.0
+STU1288,Information Tech,8.09,1,4,0,85.9,92.7,0,1,14.82
+STU1289,Information Tech,7.04,1,1,1,57.6,74.1,0,1,8.81
+STU1290,Computer Science,7.17,3,5,3,71.4,71.6,0,1,15.94
+STU1291,Mechanical,9.03,1,2,2,68.0,63.4,0,1,10.48
+STU1292,Computer Science,6.51,2,3,1,72.2,79.6,0,1,11.12
+STU1293,Civil,5.07,1,1,2,57.5,78.2,0,0,0.0
+STU1294,Computer Science,9.29,2,2,4,66.7,72.2,0,1,13.56
+STU1295,Mechanical,9.9,1,4,1,44.0,61.7,2,1,10.71
+STU1296,Mechanical,7.17,1,2,0,70.0,73.7,0,1,10.51
+STU1297,Civil,5.57,3,1,1,74.8,71.1,0,0,0.0
+STU1298,Mechanical,7.27,1,3,4,64.6,54.7,1,1,9.06
+STU1299,Electronics,7.3,0,1,3,43.8,52.9,0,0,0.0
+STU1300,Electronics,7.4,2,2,4,82.8,79.3,2,1,9.94
+STU1301,Electronics,6.43,2,3,4,73.5,38.2,1,1,9.39
+STU1302,Computer Science,8.21,0,3,0,57.1,74.7,0,1,10.73
+STU1303,Information Tech,8.15,1,4,1,63.8,65.8,1,1,10.7
+STU1304,Information Tech,6.03,2,4,0,45.5,89.0,0,1,9.56
+STU1305,Mechanical,8.33,2,5,0,52.6,65.6,1,1,9.51
+STU1306,Information Tech,9.76,3,1,4,59.9,80.6,1,1,13.23
+STU1307,Information Tech,7.78,1,2,4,86.4,66.8,1,1,12.73
+STU1308,Electronics,7.25,2,1,0,58.4,73.5,0,1,8.26
+STU1309,Computer Science,7.45,1,1,3,77.6,81.6,0,1,9.87
+STU1310,Computer Science,8.25,3,2,2,59.9,66.0,1,1,12.84
+STU1311,Information Tech,5.78,1,3,0,71.7,85.0,2,0,0.0
+STU1312,Information Tech,7.77,2,5,4,65.9,59.1,0,1,12.16
+STU1313,Computer Science,7.19,1,4,4,81.1,75.8,0,1,12.59
+STU1314,Information Tech,9.54,1,4,2,60.0,84.0,0,1,12.23
+STU1315,Information Tech,7.42,2,4,3,44.4,80.6,1,1,9.99
+STU1316,Computer Science,9.35,1,1,1,47.3,96.9,3,1,11.22
+STU1317,Information Tech,6.44,3,5,3,60.0,62.1,0,1,12.72
+STU1318,Electronics,8.22,1,5,2,49.3,54.1,0,1,10.16
+STU1319,Computer Science,7.94,2,1,4,74.2,59.1,0,1,11.01
+STU1320,Civil,6.69,1,3,0,61.0,80.6,0,0,0.0
+STU1321,Mechanical,7.79,1,5,0,100.0,78.5,0,1,12.51
+STU1322,Information Tech,8.87,1,3,4,41.9,73.3,0,1,11.9
+STU1323,Computer Science,7.26,0,5,1,71.1,57.4,0,1,9.08
+STU1324,Information Tech,5.82,0,5,1,51.1,82.0,0,1,9.02
+STU1325,Mechanical,7.58,2,3,3,60.6,56.1,0,1,9.01
+STU1326,Electronics,6.65,2,1,0,70.1,87.1,0,1,11.0
+STU1327,Mechanical,7.24,2,2,2,33.1,100.0,1,1,8.5
+STU1328,Information Tech,7.51,0,2,1,71.6,76.8,0,1,8.72
+STU1329,Electronics,5.81,1,3,0,96.5,79.6,1,0,0.0
+STU1330,Computer Science,5.9,0,3,4,61.2,65.6,0,0,0.0
+STU1331,Electronics,8.11,2,3,0,71.9,48.5,0,1,11.66
+STU1332,Computer Science,7.05,2,1,0,83.4,64.2,0,1,11.38
+STU1333,Electronics,5.0,1,2,3,65.5,57.8,0,0,0.0
+STU1334,Mechanical,8.42,2,4,4,59.3,53.2,0,1,11.4
+STU1335,Computer Science,7.89,0,1,0,33.9,94.4,0,1,7.37
+STU1336,Electronics,6.85,1,2,3,77.6,75.5,2,0,0.0
+STU1337,Computer Science,6.22,0,5,2,66.3,76.9,0,1,8.43
+STU1338,Electronics,8.48,1,1,4,52.8,68.0,0,1,8.48
+STU1339,Computer Science,7.97,2,3,0,69.9,69.8,0,1,13.54
+STU1340,Civil,9.9,3,2,4,59.2,84.5,0,1,14.94
+STU1341,Computer Science,8.04,0,1,3,60.1,71.6,1,1,9.36
+STU1342,Civil,8.01,1,3,4,77.1,78.9,1,1,11.05
+STU1343,Mechanical,7.42,2,3,1,47.9,69.5,0,1,9.48
+STU1344,Information Tech,8.46,3,1,4,83.7,67.6,0,1,13.69
+STU1345,Electronics,8.26,1,1,3,47.0,53.7,0,1,7.04
+STU1346,Electronics,8.91,1,1,0,58.1,46.3,0,1,7.8
+STU1347,Civil,7.05,1,4,4,96.8,68.6,2,1,10.31
+STU1348,Computer Science,7.14,1,5,3,84.9,72.7,1,1,12.84
+STU1349,Information Tech,7.1,3,1,1,69.5,55.3,0,1,11.49
+STU1350,Computer Science,8.43,1,2,2,53.9,71.6,0,1,10.85
